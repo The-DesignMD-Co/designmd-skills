@@ -7,19 +7,19 @@ Design Skills is a portable Agent Skills repository. The skills are plain skill 
 Use the open `skills` CLI to inspect the repository before installing anything:
 
 ```sh
-npx skills add Above-the-Fold-Studio/designmd-skills --list
+npx skills add The-DesignMD-Co/designmd-skills --list
 ```
 
 ## Install one skill
 
 ```sh
-npx skills add Above-the-Fold-Studio/designmd-skills --skill interface-critique
+npx skills add The-DesignMD-Co/designmd-skills --skill interface-critique
 ```
 
 ## Install several skills
 
 ```sh
-npx skills add Above-the-Fold-Studio/designmd-skills \
+npx skills add The-DesignMD-Co/designmd-skills \
   --skill design-context \
   --skill responsive-design \
   --skill interface-critique
@@ -30,7 +30,7 @@ npx skills add Above-the-Fold-Studio/designmd-skills \
 The upstream `skills` CLI supports agent-specific installation targets. For example:
 
 ```sh
-npx skills add Above-the-Fold-Studio/designmd-skills \
+npx skills add The-DesignMD-Co/designmd-skills \
   --skill interface-critique \
   --agent codex
 ```
@@ -38,7 +38,7 @@ npx skills add Above-the-Fold-Studio/designmd-skills \
 or:
 
 ```sh
-npx skills add Above-the-Fold-Studio/designmd-skills \
+npx skills add The-DesignMD-Co/designmd-skills \
   --skill interface-critique \
   --agent claude-code
 ```

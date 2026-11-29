@@ -24,7 +24,7 @@ Do not bypass a failed required check or unresolved review finding merely to com
 
 ## Post-merge release verification
 
-- [ ] Run `npx skills add Above-the-Fold-Studio/designmd-skills --list` against `main`.
+- [ ] Run `npx skills add The-DesignMD-Co/designmd-skills --list` against `main`.
 - [ ] Verify a selective install with `--skill interface-critique`.
 - [ ] Verify the repository is discoverable through the expected skills.sh / `skills` ecosystem path.
 - [ ] Record installation evidence with the exact repository SHA and installer version.
