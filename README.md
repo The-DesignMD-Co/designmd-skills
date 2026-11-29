@@ -42,7 +42,7 @@ The repository uses the existing open Agent Skills ecosystem rather than a
 custom installer. Inspect the catalog with:
 
 ```sh
-npx skills add Above-the-Fold-Studio/designmd-skills --list
+npx skills add The-DesignMD-Co/designmd-skills --list
 ```
 
 Then install only the skill or skills you want. See [Installation](docs/INSTALL.md)

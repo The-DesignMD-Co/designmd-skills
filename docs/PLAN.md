@@ -104,7 +104,7 @@ Rules:
 
 #### 5. Distribution, compatibility and growth system — PR #10
 
-- Verify standard `npx skills add Above-the-Fold-Studio/designmd-skills` distribution.
+- Verify standard `npx skills add The-DesignMD-Co/designmd-skills` distribution.
 - Support selective installation with `--skill <id>` and discovery with `--list`.
 - Optimize public metadata for GitHub/skills.sh discovery without misleading compatibility claims.
 - Add Claude-specific metadata only when it does not duplicate the canonical skill source.
@@ -133,9 +133,9 @@ Each `DESIGN.md` should evolve toward a useful GitHub-rendered detail page conta
 Standard installation:
 
 ```sh
-npx skills add Above-the-Fold-Studio/designmd-skills
-npx skills add Above-the-Fold-Studio/designmd-skills --skill interface-critique
-npx skills add Above-the-Fold-Studio/designmd-skills --list
+npx skills add The-DesignMD-Co/designmd-skills
+npx skills add The-DesignMD-Co/designmd-skills --skill interface-critique
+npx skills add The-DesignMD-Co/designmd-skills --list
 ```
 
 No custom CLI, hidden telemetry or DesignMD website deployment is required for v1.
