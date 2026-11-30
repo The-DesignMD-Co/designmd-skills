@@ -1,6 +1,10 @@
 # Third-party notices
 
-No third-party source is bundled in this foundation change.
+No third-party text, code or assets are bundled. Every skill file is
+original MIT-licensed writing. Sources whose ideas informed a skill are
+recorded with the role `inspiration` (or `reference` for standards and cited
+facts such as WCAG thresholds) in that skill's `provenance.json`, pinned to a
+commit where the source is a repository. None is recorded as `adapted`.
 
 Future synthesized, adapted, and reference-only entries must identify sources
 in machine-readable provenance. Adapted files must also retain every license,

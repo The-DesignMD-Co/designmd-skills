@@ -4,19 +4,36 @@
   "license": "MIT",
   "sources": [
     {
-      "name": "Jakub Krehel Skills",
-      "url": "https://github.com/jakubkrehel/skills",
-      "license": "MIT",
+      "name": "Impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0",
       "role": "inspiration",
-      "verifiedAt": "2026-08-24"
+      "commit": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
+      "verifiedAt": "2026-11-29"
     },
     {
-      "name": "Dembrandt Skills",
-      "url": "https://github.com/dembrandt/dembrandt-skills",
-      "license": "MIT",
+      "name": "Anthropic frontend-design skill",
+      "url": "https://github.com/anthropics/skills",
+      "path": "skills/frontend-design",
+      "license": "Apache-2.0",
       "role": "inspiration",
-      "verifiedAt": "2026-08-24"
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "name": "Refactoring UI",
+      "url": "https://www.refactoringui.com/",
+      "license": "All rights reserved (idea only, no text used)",
+      "role": "inspiration",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "name": "Web Content Accessibility Guidelines 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "license": "W3C Document License",
+      "role": "reference",
+      "verifiedAt": "2026-11-29"
     }
   ],
-  "notes": "Original workflow synthesized from public hierarchy skill patterns; no upstream prose or assets copied."
+  "notes": "Original text written for this library. Inspiration, by idea: surface-dependent ambition and checking the rendered page (Impeccable); concentrating emphasis in one place, which the emphasis budget turns into a channel count (Anthropic frontend-design); lowering competitors before raising the lead (Refactoring UI). The blurred greyscale glance test is a common designer practice made measurable here. Heading, color-alone and focus-order rules cite WCAG 2.2. No upstream prose, code or assets copied. Earlier versions also listed Jakub Krehel Skills and Dembrandt Skills; no idea specific to them remains in this skill, so they moved to typography and layout where their ideas are used."
 }

@@ -1,10 +1,14 @@
 {
   "positiveRouting": [
     "Turn this palette into semantic interface roles and verify state contrast.",
-    "Our alerts rely only on red, amber, and green. Add robust non-color cues."
+    "Our alerts rely only on red, amber, and green. Add robust non-color cues.",
+    "The white headline is hard to read on the hero photo.",
+    "Our brand blue is on links, badges, and decorations. Is that a problem?"
   ],
   "negativeRouting": [
     "Make the card grid adapt between 500 and 900 pixels.",
-    "Capture our audience and product constraints before redesigning."
+    "Capture our audience and product constraints before redesigning.",
+    "Headings and body text look too similar in size.",
+    "Decide which of these three buttons should be the primary action."
   ]
 }

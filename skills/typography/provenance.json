@@ -8,15 +8,54 @@
       "url": "https://github.com/jakubkrehel/skills",
       "license": "MIT",
       "role": "inspiration",
-      "verifiedAt": "2026-08-24"
+      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "verifiedAt": "2026-11-29"
     },
     {
       "name": "Dembrandt Skills",
       "url": "https://github.com/dembrandt/dembrandt-skills",
       "license": "MIT",
       "role": "inspiration",
-      "verifiedAt": "2026-08-24"
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "name": "Impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0",
+      "role": "inspiration",
+      "commit": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "name": "Vercel Web Interface Guidelines",
+      "url": "https://github.com/vercel-labs/web-interface-guidelines",
+      "license": "MIT",
+      "role": "inspiration",
+      "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "name": "Practical Typography, line length",
+      "url": "https://practicaltypography.com/line-length.html",
+      "license": "All rights reserved (facts only, no text used)",
+      "role": "reference",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "name": "APCA (Accessible Perceptual Contrast Algorithm)",
+      "url": "https://github.com/Myndex/apca-w3",
+      "license": "Custom license (see repository); thresholds cited as facts, no code used",
+      "role": "reference",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "name": "Web Content Accessibility Guidelines 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "license": "W3C Document License",
+      "role": "reference",
+      "verifiedAt": "2026-11-29"
     }
   ],
-  "notes": "Original typography workflow synthesized from public design-skill patterns; no upstream prose or assets copied."
+  "notes": "Original text written for this library. Inspiration, by idea: separating exact values from heuristics and keeping neighbouring type steps distinguishable (Jakub Krehel Skills, Dembrandt Skills); adjusting light-on-dark text and checking browser details such as tabular figures (Impeccable); short, code-checkable rules such as 16 px touch inputs and tabular numbers (Vercel Web Interface Guidelines). Line-length range cited from Practical Typography as a fact; APCA levels and WCAG 1.4.4 and 1.4.12 cited as references. The 4 px line-height grid for interface text only is this library's own rule. No upstream prose, code or assets copied."
 }

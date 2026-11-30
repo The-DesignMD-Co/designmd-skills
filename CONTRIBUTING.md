@@ -30,6 +30,14 @@ Only material with a resolved redistribution decision can ship inside a skill.
 7. Request independent review of the exact commit.
 8. Merge only after checks pass and the owner approves.
 
+## Shared references
+
+`shared/references/` holds library-wide references (severity scale, content
+stress set, render-verify procedure, state matrix). Edit the shared file,
+then copy it into every skill's `references/` folder that carries it.
+Validation fails when a copy differs from the shared file or when `SKILL.md`
+points to a reference file that does not exist.
+
 ## Adapted and synthesized work
 
 For each source, record its author, canonical URL, exact path when applicable,

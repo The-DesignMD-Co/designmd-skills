@@ -1,4 +1,4 @@
-import { readFile, stat } from "node:fs/promises";
+import { readdir, readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import Ajv2020 from "ajv/dist/2020.js";
 
@@ -50,6 +50,43 @@ export function parseFrontmatter(markdown) {
     values[line.slice(0, separator).trim()] = line.slice(separator + 1).trim();
   }
   return values;
+}
+
+// Shared references live canonically in shared/references/ and ship as
+// byte-identical copies inside each skill, so a skill installed on its own
+// is complete. A skill may omit a shared file, but any copy must match.
+export async function validateSkillReferences(root, id, skillText = "") {
+  const errors = [];
+  const sharedRoot = path.join(root, "shared", "references");
+  const skillRefs = path.join(root, "skills", id, "references");
+  let shared = [];
+  try {
+    shared = (await readdir(sharedRoot)).filter((name) => name.endsWith(".md"));
+  } catch {
+    shared = [];
+  }
+  for (const name of shared) {
+    const copy = path.join(skillRefs, name);
+    if (!(await exists(copy))) continue;
+    const [canonical, local] = await Promise.all([
+      readFile(path.join(sharedRoot, name), "utf8"),
+      readFile(copy, "utf8"),
+    ]);
+    if (canonical !== local) {
+      errors.push(
+        `${id}: references/${name} differs from shared/references/${name}; copy the shared file`,
+      );
+    }
+  }
+  const linked = new Set(
+    [...skillText.matchAll(/`references\/([a-z0-9-]+\.md)`/g)].map((m) => m[1]),
+  );
+  for (const name of linked) {
+    if (!(await exists(path.join(skillRefs, name)))) {
+      errors.push(`${id}: SKILL.md points to missing references/${name}`);
+    }
+  }
+  return errors;
 }
 
 export function validateEntry(entry, seen = new Set()) {
@@ -177,6 +214,8 @@ export async function validateRepository(root) {
         errors.push(`${entry.id}: description differs from registry`);
       }
     }
+
+    errors.push(...(await validateSkillReferences(root, entry.id, skillText)));
 
     if (await exists(path.join(skillRoot, "provenance.json"))) {
       try {

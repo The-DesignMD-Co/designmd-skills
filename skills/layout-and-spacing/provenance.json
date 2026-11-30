@@ -4,19 +4,52 @@
   "license": "MIT",
   "sources": [
     {
+      "name": "Impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0",
+      "role": "inspiration",
+      "commit": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "name": "Anthropic frontend-design skill",
+      "url": "https://github.com/anthropics/skills",
+      "path": "skills/frontend-design",
+      "license": "Apache-2.0",
+      "role": "inspiration",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "verifiedAt": "2026-11-29"
+    },
+    {
       "name": "Jakub Krehel Skills",
       "url": "https://github.com/jakubkrehel/skills",
       "license": "MIT",
       "role": "inspiration",
-      "verifiedAt": "2026-08-24"
+      "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "verifiedAt": "2026-11-29"
     },
     {
-      "name": "Dembrandt Skills",
-      "url": "https://github.com/dembrandt/dembrandt-skills",
+      "name": "Dembrandt",
+      "url": "https://github.com/dembrandt/dembrandt",
       "license": "MIT",
       "role": "inspiration",
-      "verifiedAt": "2026-08-24"
+      "commit": "62f819b6ce0681243192572fae9d0eb12ae89455",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "name": "Every Layout",
+      "url": "https://every-layout.dev/",
+      "license": "All rights reserved (idea only, no text used)",
+      "role": "inspiration",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "name": "Web Content Accessibility Guidelines 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "license": "W3C Document License",
+      "role": "reference",
+      "verifiedAt": "2026-11-29"
     }
   ],
-  "notes": "Original layout workflow synthesized from public design-skill patterns; no upstream prose or assets copied."
+  "notes": "Original text written for this library. Inspiration, by idea: avoiding stacked containers and redundant frames, generalised here as the one-grouping-device rule (Impeccable, Anthropic frontend-design); concentric corner radii (Jakub Krehel Skills); extracting and counting a site's distinct values (Dembrandt); naming layout primitives by relationship (Every Layout). The 2:1 spacing ratio applies the Gestalt proximity principle. Reflow, meaningful sequence and focus-not-obscured rules cite WCAG 2.2. No upstream prose, code or assets copied."
 }

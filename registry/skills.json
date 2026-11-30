@@ -16,10 +16,10 @@
     {
       "id": "color-and-contrast",
       "title": "Color and Contrast",
-      "description": "Build purposeful interface color roles with legible contrast, clear states, and restrained emphasis.",
+      "description": "Build and review interface color as named roles with measured contrast, consistent state changes and a sparing accent. Use when text is hard to read, grays multiply, the brand color is on everything, states or statuses rely on hue alone, text sits on images, or a dark theme needs checking.",
       "category": "foundation",
       "status": "experimental",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/color-and-contrast",
       "provenance": "synthesized",
       "testedAgents": []
@@ -38,10 +38,10 @@
     {
       "id": "layout-and-spacing",
       "title": "Layout and Spacing",
-      "description": "Create coherent interface layouts and spacing systems that preserve relationships across screen sizes.",
+      "description": "Build and review layouts whose spacing, grouping and alignment show how content relates, using a spacing scale and checks on computed values. Use when padding and gaps are inconsistent, cards are nested in cards, things look slightly misaligned, a layout breaks between breakpoints, or long content blows out a row.",
       "category": "foundation",
       "status": "experimental",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/layout-and-spacing",
       "provenance": "synthesized",
       "testedAgents": []
@@ -49,10 +49,10 @@
     {
       "id": "typography",
       "title": "Typography",
-      "description": "Choose and tune interface typography for readable hierarchy, rhythm, density, and resilient content.",
+      "description": "Set and review interface type with measurable rules for size, line length, line height, tracking, weight and numerals. Use when headings and labels blur together, text is cramped or hard to read, there are too many one-off font sizes, dark-mode text looks off, or a font change is planned.",
       "category": "foundation",
       "status": "experimental",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/typography",
       "provenance": "synthesized",
       "testedAgents": []
@@ -60,10 +60,10 @@
     {
       "id": "visual-hierarchy",
       "title": "Visual Hierarchy",
-      "description": "Strengthen interface hierarchy so attention, reading order, and primary actions are immediately clear.",
+      "description": "Fix flat, noisy or mis-prioritized screens so reading order and the one primary action are clear at a glance. Use when everything looks equally important, buttons compete, a dashboard is hard to scan, or headings do not outline the page.",
       "category": "foundation",
       "status": "experimental",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/visual-hierarchy",
       "provenance": "synthesized",
       "testedAgents": []
