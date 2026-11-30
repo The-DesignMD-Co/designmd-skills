@@ -1,10 +1,14 @@
 {
   "positiveRouting": [
     "Our headings and labels all look alike. Create a compact type hierarchy.",
-    "Tune this article layout for readable measure, rhythm, and responsive text."
+    "Tune this article layout for readable measure, rhythm, and responsive text.",
+    "We have eleven different font sizes in the codebase. Consolidate them.",
+    "Numbers in the invoice table jump around when they update."
   ],
   "negativeRouting": [
     "Make the modal keyboard accessible.",
-    "Choose the primary and secondary actions for this workflow."
+    "Choose the primary and secondary actions for this workflow.",
+    "Our muted gray text fails contrast on tinted cards.",
+    "The gaps between form groups and fields look the same."
   ]
 }

@@ -17,7 +17,26 @@ skill's core value.
 The library starts small by design. A useful, tested skill is more valuable than
 a large prompt directory.
 
-The canonical implementation and acceptance roadmap is [docs/PLAN.md](docs/PLAN.md). Update that document when scope or release criteria change rather than creating an undocumented parallel plan.
+The public roadmap is [docs/PLAN.md](docs/PLAN.md). Update it when scope or release criteria change rather than creating an undocumented parallel plan.
+
+## How the upgraded skills work
+
+Visual hierarchy, typography, layout and spacing, and color and contrast use
+an expert shape: a decision procedure keyed on context, exact rules with
+numbers and reasons, taste kept separate from defects, signature checks, a
+step that verifies the rendered page, and a fixed output format. Each ships
+`references/` with thresholds, named failures and before/after examples,
+plus four shared references (severity scale, content stress set,
+render-verify procedure and state matrix) copied from `shared/references/`
+so every skill works when installed alone.
+
+## Influences
+
+All skill text is written for this library. Ideas were shaped by public work
+including Impeccable, Anthropic's frontend-design skill, Jakub Krehel's
+skills, Dembrandt, Vercel's Web Interface Guidelines, Material Design, Radix
+Colors, Refactoring UI, Every Layout, Practical Typography, WCAG and APCA.
+Each skill's `provenance.json` records which idea came from where.
 
 ## Access and licensing
 
@@ -66,11 +85,11 @@ See [Versioning](VERSIONS.md) for per-skill and compatibility evidence rules.
 | Skill | Outcome | Status | Version |
 | --- | --- | --- | --- |
 | [Accessible Interface](skills/accessible-interface/DESIGN.md) | Design and review inclusive interfaces for keyboard, screen-reader, cognitive, and visual access. | experimental | 0.1.0 |
-| [Color and Contrast](skills/color-and-contrast/DESIGN.md) | Build purposeful interface color roles with legible contrast, clear states, and restrained emphasis. | experimental | 0.1.0 |
+| [Color and Contrast](skills/color-and-contrast/DESIGN.md) | Build and review interface color as named roles with measured contrast, consistent state changes and a sparing accent. Use when text is hard to read, grays multiply, the brand color is on everything, states or statuses rely on hue alone, text sits on images, or a dark theme needs checking. | experimental | 0.2.0 |
 | [Design Context](skills/design-context/DESIGN.md) | Capture the product, users, constraints, and design direction before making interface decisions. | experimental | 0.1.0 |
-| [Layout and Spacing](skills/layout-and-spacing/DESIGN.md) | Create coherent interface layouts and spacing systems that preserve relationships across screen sizes. | experimental | 0.1.0 |
-| [Typography](skills/typography/DESIGN.md) | Choose and tune interface typography for readable hierarchy, rhythm, density, and resilient content. | experimental | 0.1.0 |
-| [Visual Hierarchy](skills/visual-hierarchy/DESIGN.md) | Strengthen interface hierarchy so attention, reading order, and primary actions are immediately clear. | experimental | 0.1.0 |
+| [Layout and Spacing](skills/layout-and-spacing/DESIGN.md) | Build and review layouts whose spacing, grouping and alignment show how content relates, using a spacing scale and checks on computed values. Use when padding and gaps are inconsistent, cards are nested in cards, things look slightly misaligned, a layout breaks between breakpoints, or long content blows out a row. | experimental | 0.2.0 |
+| [Typography](skills/typography/DESIGN.md) | Set and review interface type with measurable rules for size, line length, line height, tracking, weight and numerals. Use when headings and labels blur together, text is cramped or hard to read, there are too many one-off font sizes, dark-mode text looks off, or a font change is planned. | experimental | 0.2.0 |
+| [Visual Hierarchy](skills/visual-hierarchy/DESIGN.md) | Fix flat, noisy or mis-prioritized screens so reading order and the one primary action are clear at a glance. Use when everything looks equally important, buttons compete, a dashboard is hard to scan, or headings do not outline the page. | experimental | 0.2.0 |
 
 ### Workflows
 

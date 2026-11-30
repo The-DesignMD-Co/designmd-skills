@@ -1,10 +1,14 @@
 {
   "positiveRouting": [
     "Everything on this dashboard has equal weight. Clarify the reading order.",
-    "Make the primary action obvious without adding more decoration."
+    "Make the primary action obvious without adding more decoration.",
+    "These two buttons both look like the main call to action. Which one should lead?",
+    "The card labels are louder than the numbers. Fix the emphasis."
   ],
   "negativeRouting": [
     "Choose an accessible error red for these tokens.",
-    "Document the product audience and brand direction before we redesign."
+    "Document the product audience and brand direction before we redesign.",
+    "Set the line height and line length for our docs pages.",
+    "Our card padding is inconsistent across the app."
   ]
 }

@@ -1,10 +1,14 @@
 {
   "positiveRouting": [
     "Unify the padding and gaps in these cards and make the layout reflow cleanly.",
-    "This page breaks between tablet and desktop widths. Redesign its layout constraints."
+    "This page breaks between tablet and desktop widths. Redesign its layout constraints.",
+    "We have cards inside cards with borders and shadows everywhere. Simplify the grouping.",
+    "A long URL pushes this table row off the screen on mobile."
   ],
   "negativeRouting": [
     "Write the error message for this failed payment.",
-    "Audit the dialog keyboard interaction pattern."
+    "Audit the dialog keyboard interaction pattern.",
+    "Pick a font pairing and type scale for the marketing site.",
+    "Our focus ring disappears on the blue button."
   ]
 }
